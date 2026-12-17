@@ -1,0 +1,25 @@
+{
+  "spec": "1",
+  "name": "创作者指挥中心",
+  "version": "1.0.0",
+  "category": "自媒体",
+  "tags": [
+    "自媒体",
+    "选题雷达",
+    "创作流水线",
+    "播客"
+  ],
+  "summary": "选题、流水线、待办一处管完创作者日常",
+  "requiredApps": [],
+  "cover": "screenshots/01.png",
+  "author": {
+    "name": "leia05530-cpu",
+    "inviteCode": "",
+    "links": {
+      "bilibili": "",
+      "douyin": "",
+      "xiaohongshu": "",
+      "x": ""
+    }
+  }
+}

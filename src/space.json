@@ -1,0 +1,8 @@
+{
+  "description": "通用自媒体创作者空间：指挥中心、创作流水线、选题雷达、灵感收藏、时间线待办、播客工作室。",
+  "entry": "client/dist/index.html",
+  "name": "创作者指挥中心",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "creator-command-center"
+}
